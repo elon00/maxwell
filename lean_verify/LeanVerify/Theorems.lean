@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms maxwell_reentrancy_blocked
+#print axioms maxwell_underpaid_rejected
+#print axioms maxwell_zero_owner_rejected
+#print axioms maxwell_mint_preserves_cap
+#print axioms maxwell_mint_conserves_supply_diff
+end LeanVerify
